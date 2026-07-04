@@ -214,9 +214,9 @@ export function AdminShell({ children }: Readonly<{ children: ReactNode }>) {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 font-[family-name:var(--font-plus-jakarta-sans)] text-gray-900 selection:bg-emerald-200">
-      <div className="flex min-h-screen">
-        <aside className="sticky top-0 hidden h-screen w-[260px] shrink-0 flex-col bg-gray-950 text-white shadow-[12px_0_36px_rgba(0,0,0,0.08)] lg:flex">
+    <div className="h-screen overflow-hidden bg-gray-50 font-[family-name:var(--font-plus-jakarta-sans)] text-gray-900 selection:bg-emerald-200">
+      <div className="flex h-screen">
+        <aside className="hidden h-screen w-[260px] shrink-0 flex-col bg-gray-950 text-white shadow-[12px_0_36px_rgba(0,0,0,0.08)] lg:flex">
           <div className="border-b border-white/10 px-6 py-6">
             <Link href="/admin/dashboard" className="flex items-center gap-3">
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-500/10 ring-1 ring-emerald-400/20">
@@ -286,7 +286,7 @@ export function AdminShell({ children }: Readonly<{ children: ReactNode }>) {
           </div>
         </aside>
 
-        <main className="flex min-w-0 flex-1 flex-col">
+        <main className="flex min-w-0 flex-1 flex-col overflow-hidden">
           <header className="sticky top-0 z-40 border-b border-gray-100 bg-white/95 px-4 py-3 shadow-[0_4px_20px_rgba(0,0,0,0.03)] backdrop-blur lg:hidden">
             <div className="flex items-center justify-between gap-3">
               <Link
