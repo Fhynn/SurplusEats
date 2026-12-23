@@ -1,10 +1,10 @@
 <div align="center">
 
-# ResQFood
+# ResQFood — Surplus Food Marketplace
 
 Prototype aplikasi web untuk food rescue, pembelian makanan surplus, dashboard owner restoran, dan dashboard admin operasional.
 
-Web application prototype for food rescue, surplus food ordering, restaurant owner operations, and admin management.
+ResQFood connects restaurants with customers who reserve surplus meals for pickup. The prototype includes QR pickup and dashboards for merchants and admins.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=111827)
